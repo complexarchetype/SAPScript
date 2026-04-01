@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "SessionStart",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'PR monitoring is configured to run daily at 5 AM via cron job. Check .claude/pr-monitor.log for recent runs.'",
+            "statusMessage": "PR monitoring configured"
+          }
+        ]
+      }
+    ]
+  }
+}
